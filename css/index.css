@@ -1,0 +1,49 @@
+main{
+    height: 100vh;
+}
+
+
+#presentation-p{
+    color: #016666ff;
+    font-weight: 500;
+}
+
+h1{
+    font-size: 42px;
+    width: 65%;
+    line-height: 1.25;
+}
+
+h2{
+    font-size: 20px;
+    font-weight: normal;
+    color: #333;
+    margin: 8px 0 16px 0;
+}
+
+#social{
+    display: flex;
+    gap: 4px;
+    transform: translateX(-8px)
+}
+
+#social button{
+    background: none;
+    border: none;
+    border-radius: 50px;
+    width: 48px;
+    height: 48px;
+}
+
+#social button:hover{
+    background-color: rgba(0, 160, 160, 0.15);
+}
+
+#social button img{
+    width: 32px;
+}
+
+#profile-img{
+    width: 360px;
+    height: 360px;
+}

@@ -1,0 +1,83 @@
+main{
+    padding: 88px 0 44px 0;
+}
+
+main .default_margin{
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+h1{
+    align-self: flex-start;
+    margin: 24px 0;
+}
+
+#align-containers{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.container{
+    display: flex;
+    width: 100%;
+    border-radius: 8px;
+    padding: 16px;
+    border: 1px solid #ebeaea;
+}
+
+.container_image{
+    border-radius: 8px;
+    max-width: 300px;
+}
+
+.align-description{
+    margin-left: 24px;
+}
+
+.align-description-reverse{
+    margin-right: 24px;
+}
+
+.align-description, .align-description-reverse{
+    display: flex;
+    flex-direction: column;
+}
+
+.container_alignLogo{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.container .align-text{
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-prefeitura{
+    width: 35px;
+}
+
+.logo-abai{
+    width: 70px;
+}
+
+h2{
+    font-size: 16px;
+    line-height: 85%;
+}
+
+.container span{
+    font-size: 14px;
+    color: #555;
+}
+
+.container p{
+    font-size: 16px;
+}
+
+.container_skills{
+    margin-top: auto;
+}
